@@ -1,0 +1,5 @@
+# keep repo lightweight
+pdf/
+state/
+tmp/
+venv/
